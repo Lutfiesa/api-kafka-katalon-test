@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01_RestApi_Producer_Consume</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d17900e4-1804-402c-8508-706a5095918b</testCaseGuid>
+</TestCaseEntity>

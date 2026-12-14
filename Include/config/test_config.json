@@ -1,0 +1,14 @@
+{
+  "api": {
+    "baseUrl": "https://jsonplaceholder.typicode.com",
+    "createEndpoint": "/posts",
+    "getEndpoint": "/posts"
+  },
+  "kafka": {
+    "bootstrapServers": "localhost:9092",
+    "topic": "orders.events",
+    "groupId": "katalon-consumer-group-01",
+    "pollTimeoutMs": 5000,
+    "maxPolls": 10
+  }
+}
